@@ -16,7 +16,8 @@
 
 ## Manual
 
-설명이 필요한 Class/function/변수에 대해 작성한다.(다이어그램 활용)
+- input 형태 : 연속된 세자리 숫자(0~9). 중복 허용 하지 않음. ex) 123, 013 등
+- 만약, 잘못된 input을 입력 시, game_count는 세아리지 않음
 
 ## Get Started
 
